@@ -1,0 +1,28 @@
+﻿@model PPPKProjekt1.Models.Recept
+
+@{
+    ViewData["Title"] = "Detalji recepta";
+}
+
+<h1>Detalji recepta</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pacijent</dt>
+        <dd class="col-sm-10">@Model.Pacijent?.Ime @Model.Pacijent?.Prezime</dd>
+
+        <dt class="col-sm-2">Datum</dt>
+        <dd class="col-sm-10">@Model.Datum.ToString("dd.MM.yyyy")</dd>
+
+        <dt class="col-sm-2">Sadržaj</dt>
+        <dd class="col-sm-10">@Model.Sadrzaj</dd>
+    </dl>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Uredi</a>
+    <a asp-action="Index" class="btn btn-secondary">Natrag na listu</a>
+</p>

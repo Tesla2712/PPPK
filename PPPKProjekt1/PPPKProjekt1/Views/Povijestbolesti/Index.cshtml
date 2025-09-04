@@ -1,0 +1,41 @@
+﻿@model IEnumerable<PPPKProjekt1.Models.Povijestbolesti>
+
+@{
+    ViewData["Title"] = "Povijest bolesti";
+}
+
+<h1>Povijest bolesti</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">Dodaj novu povijest bolesti</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Pacijent</th>
+            <th>Naziv bolesti</th>
+            <th>Početak</th>
+            <th>Kraj</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Pacijent?.Ime @item.Pacijent?.Prezime</td>
+                <td>@item.Nazivbolesti</td>
+                <td>@(item.Pocetak != default ? item.Pocetak.Value.ToString("dd.MM.yyyy") : "")</td>
+                <td>@(item.Kraj.HasValue ? item.Kraj.Value.ToString("dd.MM.yyyy") : "")</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Detalji</a>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Uredi</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Obriši</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

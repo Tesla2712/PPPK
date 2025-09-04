@@ -1,0 +1,27 @@
+﻿@model PPPKProjekt1.Models.Pregled
+@{
+    ViewData["Title"] = "Detalji pregleda";
+}
+<h1>Detalji pregleda</h1>
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pacijent</dt>
+        <dd class="col-sm-10">@Model.Pacijent?.Ime @Model.Pacijent?.Prezime</dd>
+
+        <dt class="col-sm-2">Datum i vrijeme</dt>
+        <dd class="col-sm-10">@Model.Datumvrijeme.ToString("g")</dd>
+
+        <dt class="col-sm-2">Tip pregleda</dt>
+        <dd class="col-sm-10">@Model.Tippregleda?.Naziv</dd>
+
+        <dt class="col-sm-2">Napomena</dt>
+        <dd class="col-sm-10">@Model.Napomena</dd>
+    </dl>
+</div>
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Uredi</a>
+    <a asp-action="Index" class="btn btn-secondary">Natrag na listu</a>
+</p>

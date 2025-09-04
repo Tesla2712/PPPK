@@ -1,0 +1,37 @@
+﻿@model IEnumerable<PPPKProjekt1.Models.Pregled>
+@{
+    ViewData["Title"] = "Pregledi";
+}
+<h1>Pregledi</h1>
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">Dodaj novi pregled</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Pacijent</th>
+            <th>Datum i vrijeme</th>
+            <th>Tip pregleda</th>
+            <th>Napomena</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Pacijent?.Ime @item.Pacijent?.Prezime</td>
+                <td>@item.Datumvrijeme.ToString("dd.MM.yyyy. HH:mm")</td>
+                <td>@item.Tippregleda?.Naziv</td>
+                <td>@item.Napomena</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Detalji</a>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Uredi</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Obriši</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

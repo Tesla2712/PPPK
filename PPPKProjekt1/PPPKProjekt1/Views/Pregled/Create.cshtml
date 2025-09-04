@@ -1,0 +1,49 @@
+﻿@model PPPKProjekt1.Models.Pregled
+@{
+    ViewData["Title"] = "Dodaj pregled";
+}
+
+<h1>Dodaj pregled</h1>
+
+<form asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="Pacijentid" class="control-label">Pacijent</label>
+        <select asp-for="Pacijentid" asp-items="ViewBag.Pacijenti" class="form-control">
+            <option value="">-- Odaberi pacijenta --</option>
+        </select>
+        <span asp-validation-for="Pacijentid" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Datumvrijeme" class="control-label">Datum i vrijeme</label>
+        <input asp-for="Datumvrijeme" type="datetime-local" class="form-control" />
+        <span asp-validation-for="Datumvrijeme" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Tippregledaid" class="control-label">Tip pregleda</label>
+        <select asp-for="Tippregledaid" asp-items="ViewBag.TipoviPregleda" class="form-control">
+            <option value="">-- Odaberi tip pregleda --</option>
+        </select>
+        <span asp-validation-for="Tippregledaid" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <label asp-for="Napomena" class="control-label"></label>
+        <textarea asp-for="Napomena" class="form-control"></textarea>
+        <span asp-validation-for="Napomena" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Dodaj</button>
+    <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

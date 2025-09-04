@@ -1,0 +1,44 @@
+﻿@model PPPKProjekt1.Models.Dokument
+
+@{
+    ViewData["Title"] = "Obriši dokument";
+}
+
+<h1>Obriši dokument</h1>
+
+<h3>Jesi li siguran da želiš obrisati ovaj dokument?</h3>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pregled Id</dt>
+        <dd class="col-sm-10">@Model.Pregledid</dd>
+
+        <dt class="col-sm-2">Naziv</dt>
+        <dd class="col-sm-10">@Model.Naziv</dd>
+
+        <dt class="col-sm-2">Putanja</dt>
+        <dd class="col-sm-10">@Model.Putanja</dd>
+
+        <dt class="col-sm-2">Vrsta</dt>
+        <dd class="col-sm-10">@Model.Vrsta</dd>
+
+        <dt class="col-sm-2">Veličina</dt>
+        <dd class="col-sm-10">@Model.Velicina</dd>
+
+        <dt class="col-sm-2">Datum dodavanja</dt>
+        <dd class="col-sm-10">
+            @(
+                Model.Datumdodavanja.HasValue ? Model.Datumdodavanja.Value.ToString("g") : "Nije definiran"
+                )
+        </dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Obriši</button>
+        <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+    </form>
+</div>

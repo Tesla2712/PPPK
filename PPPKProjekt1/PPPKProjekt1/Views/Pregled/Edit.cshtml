@@ -1,0 +1,48 @@
+﻿@model PPPKProjekt1.Models.Pregled
+@{
+    ViewData["Title"] = "Uredi pregled";
+}
+
+<h1>Uredi pregled</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Pacijentid" class="control-label"></label>
+        <select asp-for="Pacijentid" asp-items="ViewBag.PacijentiList" class="form-control">
+            <option value="">-- Odaberi pacijenta --</option>
+        </select>
+        <span asp-validation-for="Pacijentid" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Datumvrijeme" class="control-label"></label>
+        <input asp-for="Datumvrijeme" type="datetime-local" class="form-control" />
+        <span asp-validation-for="Datumvrijeme" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Tippregleda" class="control-label"></label>
+        <select asp-for="Tippregleda" asp-items="ViewBag.TipoviPregleda" class="form-control">
+            <option value="">-- Odaberi tip pregleda --</option>
+        </select>
+        <span asp-validation-for="Tippregleda" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <label asp-for="Napomena" class="control-label"></label>
+        <textarea asp-for="Napomena" class="form-control"></textarea>
+        <span asp-validation-for="Napomena" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Spremi</button>
+    <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

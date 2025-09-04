@@ -1,0 +1,42 @@
+﻿@model PPPKProjekt1.Models.Dokument
+
+@{
+    ViewData["Title"] = "Detalji dokumenta";
+}
+
+<h1>Detalji dokumenta</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pregled</dt>
+        <dd class="col-sm-10">@Model.Pregled?.Pacijent.Ime @Model.Pregled?.Pacijent.Prezime - @Model.Pregled?.Datumvrijeme.ToString("g")</dd>
+
+
+        <dt class="col-sm-2">Naziv</dt>
+        <dd class="col-sm-10">@Model.Naziv</dd>
+
+        <dt class="col-sm-2">Putanja</dt>
+        <dd class="col-sm-10">@Model.Putanja</dd>
+
+        <dt class="col-sm-2">Vrsta</dt>
+        <dd class="col-sm-10">@Model.Vrsta</dd>
+
+        <dt class="col-sm-2">Veličina</dt>
+        <dd class="col-sm-10">@Model.Velicina</dd>
+
+        <dt class="col-sm-2">Datum dodavanja</dt>
+        <dd class="col-sm-10">
+            @(
+                Model.Datumdodavanja.HasValue ? Model.Datumdodavanja.Value.ToString("g") : "Nije definiran"
+                )
+        </dd>
+    </dl>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Uredi</a>
+    <a asp-action="Index" class="btn btn-secondary">Natrag na listu</a>
+</p>

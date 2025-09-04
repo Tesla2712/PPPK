@@ -1,0 +1,36 @@
+﻿@model PPPKProjekt1.Models.Povijestbolesti
+
+@{
+    ViewData["Title"] = "Detalji povijesti bolesti";
+}
+
+<h1>Detalji povijesti bolesti</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt>Pacijent</dt>
+        <dd>@Model.Pacijent.Ime @Model.Pacijent.Prezime</dd>
+
+
+        <dt class="col-sm-2">Naziv bolesti</dt>
+        <dd class="col-sm-10">@Model.Nazivbolesti</dd>
+
+        <dt class="col-sm-2">Početak</dt>
+        <dd class="col-sm-10"></dd>
+
+        <dt class="col-sm-2">Kraj</dt>
+        <dd class="col-sm-10">
+            @(
+                Model.Kraj.HasValue ? Model.Kraj.Value.ToString("dd.MM.yyyy") : "Nije definiran"
+                )
+        </dd>
+    </dl>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Uredi</a>
+    <a asp-action="Index" class="btn btn-secondary">Natrag na listu</a>
+</p>

@@ -1,0 +1,155 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PPPKProjekt1
+build_property.RootNamespace = PPPKProjekt1
+build_property.ProjectDir = C:\Users\marko\Desktop\Projekti\PPPK\PPPKProjekt1\PPPKProjekt1\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\marko\Desktop\Projekti\PPPK\PPPKProjekt1\PPPKProjekt1
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Dokument/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9rdW1lbnRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Dokument/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9rdW1lbnRcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Dokument/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9rdW1lbnRcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Dokument/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9rdW1lbnRcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Dokument/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9rdW1lbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pacijent/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWplbnRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pacijent/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWplbnRcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pacijent/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWplbnRcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pacijent/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWplbnRcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pacijent/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWplbnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Povijestbolesti/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG92aWplc3Rib2xlc3RpXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Povijestbolesti/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG92aWplc3Rib2xlc3RpXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Povijestbolesti/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG92aWplc3Rib2xlc3RpXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Povijestbolesti/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG92aWplc3Rib2xlc3RpXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Povijestbolesti/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUG92aWplc3Rib2xlc3RpXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pregled/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ2xlZFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pregled/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ2xlZFxEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pregled/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ2xlZFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pregled/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ2xlZFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Pregled/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlZ2xlZFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Recept/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjZXB0XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Recept/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjZXB0XERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Recept/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjZXB0XERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Recept/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjZXB0XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Recept/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVjZXB0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/marko/Desktop/Projekti/PPPK/PPPKProjekt1/PPPKProjekt1/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-7vhu63muu9

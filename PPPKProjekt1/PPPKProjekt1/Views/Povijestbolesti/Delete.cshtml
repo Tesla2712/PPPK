@@ -1,0 +1,38 @@
+﻿@model PPPKProjekt1.Models.Povijestbolesti
+
+@{
+    ViewData["Title"] = "Obriši povijest bolesti";
+}
+
+<h1>Obriši povijest bolesti</h1>
+
+<h3>Jesi li siguran da želiš obrisati ovu povijest bolesti?</h3>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pacijent Id</dt>
+        <dd class="col-sm-10">@Model.Pacijentid</dd>
+
+        <dt class="col-sm-2">Naziv bolesti</dt>
+        <dd class="col-sm-10">@Model.Nazivbolesti</dd>
+
+        <dt class="col-sm-2">Početak</dt>
+        <dd class="col-sm-10"></dd>
+
+        <dt class="col-sm-2">Kraj</dt>
+        <dd class="col-sm-10">
+            @(
+                Model.Kraj.HasValue ? Model.Kraj.Value.ToString("dd.MM.yyyy") : "Nije definiran"
+                )
+        </dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Obriši</button>
+        <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+    </form>
+</div>

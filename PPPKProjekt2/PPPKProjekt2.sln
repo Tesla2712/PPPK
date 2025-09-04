@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "WebScrape", "WebScrape\WebScrape.pyproj", "{D61CCBD4-8C12-425E-8C1F-7E377FC31823}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Minio", "Minio\Minio.pyproj", "{B77B02AD-A93F-4179-BA2F-359187E30369}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "MongoDb", "MongoDb\MongoDb.pyproj", "{68EB6C84-0FE0-4550-B163-429465B47AC1}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "MergeData", "MergeData\MergeData.pyproj", "{F7A56EE8-C2A4-4E08-8C41-3258C1BAA283}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "DataVisualization", "DataVisualization\DataVisualization.pyproj", "{C05DA8C1-77F8-4F15-B4B1-8E5F52219950}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D61CCBD4-8C12-425E-8C1F-7E377FC31823}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D61CCBD4-8C12-425E-8C1F-7E377FC31823}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B77B02AD-A93F-4179-BA2F-359187E30369}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B77B02AD-A93F-4179-BA2F-359187E30369}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68EB6C84-0FE0-4550-B163-429465B47AC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68EB6C84-0FE0-4550-B163-429465B47AC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7A56EE8-C2A4-4E08-8C41-3258C1BAA283}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7A56EE8-C2A4-4E08-8C41-3258C1BAA283}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C05DA8C1-77F8-4F15-B4B1-8E5F52219950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C05DA8C1-77F8-4F15-B4B1-8E5F52219950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

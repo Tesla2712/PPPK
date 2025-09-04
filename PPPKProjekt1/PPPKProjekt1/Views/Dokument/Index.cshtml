@@ -1,0 +1,43 @@
+﻿@model IEnumerable<PPPKProjekt1.Models.Dokument>
+@{
+    ViewData["Title"] = "Dokumenti";
+}
+<h1>Dokumenti</h1>
+<p>
+    <a asp-action="Create" class="btn btn-primary mb-3">Dodaj novi dokument</a>
+</p>
+<table class="table table-striped" style="min-width: 900px;">
+    <thead>
+        <tr>
+            <th style="width:5%;">Id</th>
+            <th style="width:15%;">Pacijent</th>
+            <th style="width:20%;">Naziv</th>
+            <th style="width:20%;">Putanja</th>
+            <th style="width:15%;">Vrsta</th>
+            <th style="width:10%;">Veličina</th>
+            <th style="width:15%;">Datum dodavanja</th>
+            <th style="width:10%;"></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Pregled?.Pacijent.Ime @item.Pregled?.Pacijent.Prezime</td>
+                <td>@item.Naziv</td>
+                <td style="word-break: break-all;">@item.Putanja</td>
+                <td>@item.Vrsta</td>
+                <td>@item.Velicina</td>
+                <td>@(item.Datumdodavanja.HasValue ? item.Datumdodavanja.Value.ToString("dd.MM.yyyy.") : "")</td>
+                <td>
+                    <div class="d-flex gap-1">
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Detalji</a>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Uredi</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Obriši</a>
+                    </div>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

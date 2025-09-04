@@ -1,0 +1,32 @@
+﻿@model PPPKProjekt1.Models.Recept
+
+@{
+    ViewData["Title"] = "Obriši recept";
+}
+
+<h1>Obriši recept</h1>
+
+<h3>Jesi li siguran da želiš obrisati ovaj recept?</h3>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Id</dt>
+        <dd class="col-sm-10">@Model.Id</dd>
+
+        <dt class="col-sm-2">Pacijent</dt>
+        <dd class="col-sm-10">@Model.Pacijent?.Ime @Model.Pacijent?.Prezime</dd>
+
+
+        <dt class="col-sm-2">Datum</dt>
+        <dd class="col-sm-10">@Model.Datum.ToString("dd.MM.yyyy")</dd>
+
+        <dt class="col-sm-2">Sadržaj</dt>
+        <dd class="col-sm-10">@Model.Sadrzaj</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Obriši</button>
+        <a asp-action="Index" class="btn btn-secondary">Poništi</a>
+    </form>
+</div>
